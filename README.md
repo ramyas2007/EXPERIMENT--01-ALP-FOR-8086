@@ -68,7 +68,7 @@ HLT
 ret
 ```
  ## Output  
- <img width="1913" height="740" alt="Screenshot 2026-11-26 103826" src="https://github.com/user-attachments/assets/9b4e17ce-4013-40e2-8e0e-cff7823d1ae5" />
+<img width="1917" height="1135" alt="image" src="https://github.com/user-attachments/assets/50270849-9efc-4c11-bd5b-90465dcf51dc" />
 
 
 ## Division alp 
@@ -79,7 +79,7 @@ DIV BL
 HLT
 ```
 ## Output  
-<img width="1917" height="745" alt="Screenshot 2026-11-26 104018" src="https://github.com/user-attachments/assets/da87197a-9318-4ede-9da8-1e7b63570445" />
+<img width="1917" height="1132" alt="image" src="https://github.com/user-attachments/assets/3065448e-460a-46c1-a124-00215bfa460e" />
 
 ## And of 8 bit numbers ALP
 ```assembly
@@ -89,7 +89,7 @@ AND AL,BL
 HLT
 ```
 ## Output
-<img width="1917" height="595" alt="Screenshot 2026-11-26 104414" src="https://github.com/user-attachments/assets/58962412-6605-4f16-bcbb-310048046062" />
+<img width="1917" height="1132" alt="image" src="https://github.com/user-attachments/assets/97792142-b9df-4116-b59f-36b7d36dc0c1" />
 
 
 ## OR of 8 bit numbers ALP
@@ -100,7 +100,7 @@ OR AL,BL
 HLT
 ```
 ## Output
-<img width="1606" height="655" alt="Screenshot 2026-11-26 104903" src="https://github.com/user-attachments/assets/29c4eb02-00ce-41fc-be5d-86ba4235c2fa" />
+<img width="1917" height="1135" alt="image" src="https://github.com/user-attachments/assets/951c6cf5-8557-4a33-a9a8-97880f62234d" />
 
 
 ## NOT of 8 bit number ALP
@@ -110,7 +110,7 @@ NOT AL
 HLT
 ```
 ## Output
-<img width="1917" height="600" alt="Screenshot 2026-11-26 105629" src="https://github.com/user-attachments/assets/afcf0fa5-ef82-4d55-815b-40b097799ddd" />
+<img width="1917" height="1145" alt="image" src="https://github.com/user-attachments/assets/52fed0cb-f785-431d-b3c3-e66be838c603" />
 
 
 ## XOR of 8 bit number ALP
@@ -122,7 +122,7 @@ HLT
 ```
 
 ## Output
-<img width="1511" height="632" alt="Screenshot 2026-11-26 105850" src="https://github.com/user-attachments/assets/33150b95-53f5-4719-a8e7-8a7c7a53779e" />
+<img width="1917" height="1135" alt="image" src="https://github.com/user-attachments/assets/76c540c8-8af5-41f2-a68e-1d28268cb23e" />
 
 
 ## Result :
